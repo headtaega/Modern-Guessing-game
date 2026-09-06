@@ -1,7 +1,5 @@
 import random
 
-import random
-
 def guessing_game():
     print("Welcome to the Random Number Guessing Game.")
     print("=" * 50)
