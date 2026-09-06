@@ -12,7 +12,7 @@ Guess a random number between 1-100. The game tells you if your guess is too hig
 
 ```bash
 git clone https://github.com/headtaega/Modern-Guessing-game.git
-cd Guessing game
+cd ~/Guessing game
 ```
 
 ### Option 2: Download ZIP
@@ -28,7 +28,7 @@ cd Guessing game
 ## How to Run
 
 ```bash
-python3 Guessing game.py
+python3 Guessing_game.py
 ```
 
 ## Author
