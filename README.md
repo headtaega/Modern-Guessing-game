@@ -8,7 +8,10 @@ Guess a random number between 1-100. The game tells you if your guess is too hig
 
 ## Installation
 
-Clone the repo or download
+Clone or download the project
+Make sure Python 3 is installed:
+
+   python3 --version
 
 ## How to Run
 
