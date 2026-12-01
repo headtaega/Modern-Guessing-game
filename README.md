@@ -11,7 +11,9 @@ Guess a random number between 1-100. The game tells you if your guess is too hig
 Clone or download the project
 Make sure Python 3 is installed:
 
+```bash
    python3 --version
+```
 
 ## How to Run
 
