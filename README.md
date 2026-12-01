@@ -12,7 +12,7 @@ Clone or download the project
 Make sure Python 3 is installed:
 
 ```bash
-   python3 --version
+python3 --version
 ```
 
 ## How to Run
