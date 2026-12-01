@@ -8,22 +8,7 @@ Guess a random number between 1-100. The game tells you if your guess is too hig
 
 ## Installation
 
-### Option 1: Clone the repository
-
-```bash
-git clone https://github.com/headtaega/Modern-Guessing-game.git
-cd ~/Guessing game
-```
-
-### Option 2: Download ZIP
-
-1. Go to https://github.com/headtaega/Modern-Guessing-game
-
-2. Click green "Code" button
-
-3. Click "Download ZIP"
-
-4. Unzip the folder
+Clone the repo or download
 
 ## How to Run
 
